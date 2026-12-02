@@ -70,8 +70,8 @@ I'm a MERN stack developer from Karachi, Pakistan. I build complete web applicat
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=RafiaMuhammadHussain&show_icons=true&theme=dark&hide_border=true&count_private=false" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafiaMuhammadHussain&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=RafiaMuhammadHussain&show_icons=true&theme=dark&hide_border=true&count_private=false" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=RafiaMuhammadHussain&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
 
 <br/>
 
