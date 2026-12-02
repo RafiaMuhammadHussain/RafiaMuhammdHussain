@@ -57,10 +57,10 @@ I'm a MERN stack developer from Karachi, Pakistan. I build complete web applicat
 
 | Project | Description | Tech | Live | Code |
 |---------|-------------|------|------|------|
+| **Student Management Dashboard** | Full-stack dashboard to add, edit, delete and search students | React (Vite), Node.js, Express, MongoDB | [Live Demo](https://student-backend-three.vercel.app/) · [GitHub](https://github.com/RafiaMuhammadHussain/student-management-system) |
 | **Project Sharing App** | Platform to share and browse projects, with Firebase backend | React.js, Tailwind CSS, Firebase | [Live Demo](https://project-sharing-app-reactjs.vercel.app/) | [GitHub](https://github.com/RafiaMuhammadHussain/Project-Sharing-App) |
 | **Shopease Ecommerce** | Responsive ecommerce website with a component-based UI | React.js | [Live Demo](https://shopease-ecommerce-react-js.vercel.app/) | [GitHub](https://github.com/RafiaMuhammadHussain/Shopease-Ecommerce-React-Js) |
 | **TaskFlow Application** | Task management app to organize and track daily tasks | React.js | [Live Demo](https://task-flow-application-react-js.vercel.app/) | [GitHub](https://github.com/RafiaMuhammadHussain/TaskFlow-Application-ReactJS) |
-| **Student Management Dashboard** | Dashboard to manage student records | React.js | [Live Demo](https://student-management-dashboard-react.vercel.app/) | [GitHub](https://github.com/RafiaMuhammadHussain/Student-Management-Dashboard-React-JS) |
 | **KidsZone Website** | Colorful, responsive website designed for kids | HTML, CSS | [Live Demo](https://kids-zone-website.vercel.app/) | Private |
 | **Firebase CRUD App** | Create, read, update and delete student records with Firebase Realtime Database | HTML, CSS, JavaScript, Firebase | [Live Demo](https://rafiamuhammadhussain.github.io/Crud-Operations-With-Firebase/) | [GitHub](https://github.com/RafiaMuhammadHussain/Crud-Operations-With-Firebase) |
 | **Weather App** | Real-time weather data using the Open-Meteo API | HTML, CSS, JavaScript, REST API | [Live Demo](https://weather-app-beige-nine-91.vercel.app/) | [GitHub](https://github.com/RafiaMuhammadHussain/Weather-App) |
