@@ -57,7 +57,7 @@ I'm a MERN stack developer from Karachi, Pakistan. I build complete web applicat
 
 | Project | Description | Tech | Live | Code |
 |---------|-------------|------|------|------|
-| **Student Management Dashboard** | Full-stack dashboard to add, edit, delete and search students | React (Vite), Node.js, Express, MongoDB | [Live Demo](https://student-backend-three.vercel.app/) · [GitHub](https://github.com/RafiaMuhammadHussain/student-management-system) |
+| **Student Management Dashboard** | Full-stack dashboard to add, edit, delete and search students | React (Vite), Node.js, Express, MongoDB | [Live Demo](https://student-management-system-phi-lemon.vercel.app/) | [GitHub](https://github.com/RafiaMuhammadHussain/student-management-system) |
 | **Project Sharing App** | Platform to share and browse projects, with Firebase backend | React.js, Tailwind CSS, Firebase | [Live Demo](https://project-sharing-app-reactjs.vercel.app/) | [GitHub](https://github.com/RafiaMuhammadHussain/Project-Sharing-App) |
 | **Shopease Ecommerce** | Responsive ecommerce website with a component-based UI | React.js | [Live Demo](https://shopease-ecommerce-react-js.vercel.app/) | [GitHub](https://github.com/RafiaMuhammadHussain/Shopease-Ecommerce-React-Js) |
 | **TaskFlow Application** | Task management app to organize and track daily tasks | React.js | [Live Demo](https://task-flow-application-react-js.vercel.app/) | [GitHub](https://github.com/RafiaMuhammadHussain/TaskFlow-Application-ReactJS) |
